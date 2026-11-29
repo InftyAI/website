@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28",
-  "total": 106,
-  "located": 64,
+  "generated": "2026-11-29",
+  "total": 107,
+  "located": 65,
   "places": [
     {
       "label": "Shanghai, China",
@@ -80,6 +80,39 @@
       "more": 0
     },
     {
+      "label": "India",
+      "country": "India",
+      "lat": 22,
+      "lng": 79,
+      "countryOnly": true,
+      "short": "India",
+      "offset": {
+        "dx": -11,
+        "dy": 4,
+        "anchor": "end"
+      },
+      "count": 4,
+      "people": [
+        {
+          "login": "alichherawalla",
+          "avatar": "https://avatars.githubusercontent.com/u/4958010?v=4&s=64"
+        },
+        {
+          "login": "SanjanShiv",
+          "avatar": "https://avatars.githubusercontent.com/u/90202905?v=4&s=64"
+        },
+        {
+          "login": "VedantMadane",
+          "avatar": "https://avatars.githubusercontent.com/u/6527493?v=4&s=64"
+        },
+        {
+          "login": "zlareb1",
+          "avatar": "https://avatars.githubusercontent.com/u/14848428?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
+    {
       "label": "Germany",
       "country": "Germany",
       "lat": 51,
@@ -104,35 +137,6 @@
         {
           "login": "mertkayacs",
           "avatar": "https://avatars.githubusercontent.com/u/47145541?v=4&s=64"
-        }
-      ],
-      "more": 0
-    },
-    {
-      "label": "India",
-      "country": "India",
-      "lat": 22,
-      "lng": 79,
-      "countryOnly": true,
-      "short": "India",
-      "offset": {
-        "dx": -11,
-        "dy": 4,
-        "anchor": "end"
-      },
-      "count": 3,
-      "people": [
-        {
-          "login": "SanjanShiv",
-          "avatar": "https://avatars.githubusercontent.com/u/90202905?v=4&s=64"
-        },
-        {
-          "login": "VedantMadane",
-          "avatar": "https://avatars.githubusercontent.com/u/6527493?v=4&s=64"
-        },
-        {
-          "login": "zlareb1",
-          "avatar": "https://avatars.githubusercontent.com/u/14848428?v=4&s=64"
         }
       ],
       "more": 0
@@ -946,7 +950,7 @@
   "regions": [
     {
       "name": "Asia",
-      "count": 22,
+      "count": 23,
       "percent": 21
     },
     {
@@ -1001,6 +1005,10 @@
     {
       "login": "alexsergivan",
       "avatar": "https://avatars.githubusercontent.com/u/7488348?v=4&s=64"
+    },
+    {
+      "login": "alichherawalla",
+      "avatar": "https://avatars.githubusercontent.com/u/4958010?v=4&s=64"
     },
     {
       "login": "alirezamshi",
