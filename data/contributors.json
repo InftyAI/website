@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29",
-  "total": 107,
+  "generated": "2026-12-01",
+  "total": 108,
   "located": 65,
   "places": [
     {
@@ -956,7 +956,7 @@
     {
       "name": "Europe",
       "count": 19,
-      "percent": 18
+      "percent": 17
     },
     {
       "name": "North America",
@@ -980,9 +980,9 @@
     },
     {
       "name": "Unlisted",
-      "count": 42,
+      "count": 43,
       "note": "Contributors whose GitHub profile does not say where they are.",
-      "percent": 39
+      "percent": 40
     }
   ],
   "people": [
@@ -1209,6 +1209,10 @@
     {
       "login": "nicoloboschi",
       "avatar": "https://avatars.githubusercontent.com/u/23314389?v=4&s=64"
+    },
+    {
+      "login": "nishantchoudhary-sketch",
+      "avatar": "https://avatars.githubusercontent.com/u/279615021?v=4&s=64"
     },
     {
       "login": "nk-ag",
