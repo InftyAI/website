@@ -135,6 +135,12 @@
       "lat": 18.52,
       "lng": 73.86
     },
+    "dhaka": {
+      "label": "Dhaka, Bangladesh",
+      "country": "Bangladesh",
+      "lat": 23.81,
+      "lng": 90.41
+    },
     "lucknow": {
       "label": "Lucknow, India",
       "country": "India",
@@ -1997,6 +2003,8 @@
     "chennai, india": "chennai",
     "pune, india": "pune",
     "lucknow, india": "lucknow",
+    "dhaka, bangladesh": "dhaka",
+    "dacca": "dhaka",
     "lucknow, uttar pradesh": "lucknow",
     "lucknow, uttar pradesh, india": "lucknow",
     "ho chi minh": "ho chi minh city",
