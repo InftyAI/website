@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-07",
   "total": 109,
-  "located": 65,
+  "located": 66,
   "places": [
     {
       "label": "Shanghai, China",
@@ -825,6 +825,26 @@
       "more": 0
     },
     {
+      "label": "Dhaka, Bangladesh",
+      "country": "Bangladesh",
+      "lat": 23.81,
+      "lng": 90.41,
+      "short": "Dhaka",
+      "offset": {
+        "dx": 11,
+        "dy": 4,
+        "anchor": "start"
+      },
+      "count": 1,
+      "people": [
+        {
+          "login": "shihabshahrier",
+          "avatar": "https://avatars.githubusercontent.com/u/77823774?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
+    {
       "label": "Minsk, Belarus",
       "country": "Belarus",
       "lat": 53.9,
@@ -945,13 +965,13 @@
       "more": 0
     }
   ],
-  "cities": 33,
-  "countryCount": 25,
+  "cities": 34,
+  "countryCount": 26,
   "regions": [
     {
       "name": "Asia",
-      "count": 23,
-      "percent": 21
+      "count": 24,
+      "percent": 22
     },
     {
       "name": "Europe",
@@ -980,9 +1000,9 @@
     },
     {
       "name": "Unlisted",
-      "count": 44,
+      "count": 43,
       "note": "Contributors whose GitHub profile does not say where they are.",
-      "percent": 40
+      "percent": 39
     }
   ],
   "people": [
