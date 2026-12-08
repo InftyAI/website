@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
-  "total": 109,
-  "located": 66,
+  "generated": "2026-12-08",
+  "total": 110,
+  "located": 67,
   "places": [
     {
       "label": "Shanghai, China",
@@ -665,6 +665,27 @@
       "more": 0
     },
     {
+      "label": "Israel",
+      "country": "Israel",
+      "lat": 31.4,
+      "lng": 35,
+      "countryOnly": true,
+      "short": "Israel",
+      "offset": {
+        "dx": 11,
+        "dy": 4,
+        "anchor": "start"
+      },
+      "count": 1,
+      "people": [
+        {
+          "login": "nimrodbusany",
+          "avatar": "https://avatars.githubusercontent.com/u/8783712?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
+    {
       "label": "Sacramento, USA",
       "country": "United States",
       "lat": 38.58,
@@ -966,12 +987,12 @@
     }
   ],
   "cities": 34,
-  "countryCount": 26,
+  "countryCount": 27,
   "regions": [
     {
       "name": "Asia",
-      "count": 24,
-      "percent": 22
+      "count": 25,
+      "percent": 23
     },
     {
       "name": "Europe",
@@ -986,7 +1007,7 @@
     {
       "name": "Oceania",
       "count": 4,
-      "percent": 4
+      "percent": 3
     },
     {
       "name": "South America",
@@ -1229,6 +1250,10 @@
     {
       "login": "nicoloboschi",
       "avatar": "https://avatars.githubusercontent.com/u/23314389?v=4&s=64"
+    },
+    {
+      "login": "nimrodbusany",
+      "avatar": "https://avatars.githubusercontent.com/u/8783712?v=4&s=64"
     },
     {
       "login": "nishantchoudhary-sketch",
