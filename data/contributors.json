@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-09",
-  "total": 112,
+  "total": 113,
   "located": 67,
   "places": [
     {
@@ -1007,7 +1007,7 @@
     {
       "name": "Oceania",
       "count": 4,
-      "percent": 4
+      "percent": 3
     },
     {
       "name": "South America",
@@ -1021,9 +1021,9 @@
     },
     {
       "name": "Unlisted",
-      "count": 45,
+      "count": 46,
       "note": "Contributors whose GitHub profile does not say where they are.",
-      "percent": 40
+      "percent": 41
     }
   ],
   "people": [
@@ -1086,6 +1086,10 @@
     {
       "login": "carlory",
       "avatar": "https://avatars.githubusercontent.com/u/28390961?v=4&s=64"
+    },
+    {
+      "login": "christianromeni",
+      "avatar": "https://avatars.githubusercontent.com/u/1358040?v=4&s=64"
     },
     {
       "login": "cloudgpuapp",
