@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08",
-  "total": 110,
+  "generated": "2026-12-09",
+  "total": 112,
   "located": 67,
   "places": [
     {
@@ -992,7 +992,7 @@
     {
       "name": "Asia",
       "count": 25,
-      "percent": 23
+      "percent": 22
     },
     {
       "name": "Europe",
@@ -1002,12 +1002,12 @@
     {
       "name": "North America",
       "count": 15,
-      "percent": 14
+      "percent": 13
     },
     {
       "name": "Oceania",
       "count": 4,
-      "percent": 3
+      "percent": 4
     },
     {
       "name": "South America",
@@ -1021,9 +1021,9 @@
     },
     {
       "name": "Unlisted",
-      "count": 43,
+      "count": 45,
       "note": "Contributors whose GitHub profile does not say where they are.",
-      "percent": 39
+      "percent": 40
     }
   ],
   "people": [
@@ -1074,6 +1074,10 @@
     {
       "login": "awdemos",
       "avatar": "https://avatars.githubusercontent.com/u/159745380?v=4&s=64"
+    },
+    {
+      "login": "BN-KR",
+      "avatar": "https://avatars.githubusercontent.com/u/151679212?v=4&s=64"
     },
     {
       "login": "caozhuozi",
@@ -1378,6 +1382,10 @@
     {
       "login": "svalench",
       "avatar": "https://avatars.githubusercontent.com/u/20963370?v=4&s=64"
+    },
+    {
+      "login": "TanZeyu",
+      "avatar": "https://avatars.githubusercontent.com/u/114698844?v=4&s=64"
     },
     {
       "login": "ThibautMelen",
