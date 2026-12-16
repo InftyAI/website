@@ -1,8 +1,48 @@
 {
-  "generated": "2026-12-14",
-  "total": 113,
-  "located": 66,
+  "generated": "2026-12-16",
+  "total": 118,
+  "located": 69,
   "places": [
+    {
+      "label": "San Francisco, USA",
+      "country": "United States",
+      "lat": 37.77,
+      "lng": -122.42,
+      "short": "San Francisco",
+      "offset": {
+        "dx": -11,
+        "dy": 4,
+        "anchor": "end"
+      },
+      "count": 6,
+      "people": [
+        {
+          "login": "paralleliq",
+          "avatar": "https://avatars.githubusercontent.com/u/241533185?v=4&s=64"
+        },
+        {
+          "login": "badmonster0",
+          "avatar": "https://avatars.githubusercontent.com/u/1772842?v=4&s=64"
+        },
+        {
+          "login": "Max17190",
+          "avatar": "https://avatars.githubusercontent.com/u/79293757?v=4&s=64"
+        },
+        {
+          "login": "neerazz",
+          "avatar": "https://avatars.githubusercontent.com/u/43318996?v=4&s=64"
+        },
+        {
+          "login": "nk-ag",
+          "avatar": "https://avatars.githubusercontent.com/u/46679818?v=4&s=64"
+        },
+        {
+          "login": "rohilvagarwal",
+          "avatar": "https://avatars.githubusercontent.com/u/88454899?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
     {
       "label": "Shanghai, China",
       "country": "China",
@@ -44,42 +84,6 @@
       "more": 0
     },
     {
-      "label": "San Francisco, USA",
-      "country": "United States",
-      "lat": 37.77,
-      "lng": -122.42,
-      "short": "San Francisco",
-      "offset": {
-        "dx": -11,
-        "dy": 4,
-        "anchor": "end"
-      },
-      "count": 5,
-      "people": [
-        {
-          "login": "paralleliq",
-          "avatar": "https://avatars.githubusercontent.com/u/241533185?v=4&s=64"
-        },
-        {
-          "login": "Max17190",
-          "avatar": "https://avatars.githubusercontent.com/u/79293757?v=4&s=64"
-        },
-        {
-          "login": "neerazz",
-          "avatar": "https://avatars.githubusercontent.com/u/43318996?v=4&s=64"
-        },
-        {
-          "login": "nk-ag",
-          "avatar": "https://avatars.githubusercontent.com/u/46679818?v=4&s=64"
-        },
-        {
-          "login": "rohilvagarwal",
-          "avatar": "https://avatars.githubusercontent.com/u/88454899?v=4&s=64"
-        }
-      ],
-      "more": 0
-    },
-    {
       "label": "India",
       "country": "India",
       "lat": 22,
@@ -94,6 +98,10 @@
       "count": 4,
       "people": [
         {
+          "login": "zlareb1",
+          "avatar": "https://avatars.githubusercontent.com/u/14848428?v=4&s=64"
+        },
+        {
           "login": "alichherawalla",
           "avatar": "https://avatars.githubusercontent.com/u/4958010?v=4&s=64"
         },
@@ -104,10 +112,6 @@
         {
           "login": "VedantMadane",
           "avatar": "https://avatars.githubusercontent.com/u/6527493?v=4&s=64"
-        },
-        {
-          "login": "zlareb1",
-          "avatar": "https://avatars.githubusercontent.com/u/14848428?v=4&s=64"
         }
       ],
       "more": 0
@@ -499,6 +503,27 @@
       "more": 0
     },
     {
+      "label": "Brazil",
+      "country": "Brazil",
+      "lat": -10,
+      "lng": -52,
+      "countryOnly": true,
+      "short": "Brazil",
+      "offset": {
+        "dx": 11,
+        "dy": 4,
+        "anchor": "start"
+      },
+      "count": 1,
+      "people": [
+        {
+          "login": "gabsferreira",
+          "avatar": "https://avatars.githubusercontent.com/u/810549?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
+    {
       "label": "Chengdu, China",
       "country": "China",
       "lat": 30.57,
@@ -534,6 +559,26 @@
         {
           "login": "heiwen",
           "avatar": "https://avatars.githubusercontent.com/u/3409733?v=4&s=64"
+        }
+      ],
+      "more": 0
+    },
+    {
+      "label": "New Delhi, India",
+      "country": "India",
+      "lat": 28.61,
+      "lng": 77.21,
+      "short": "New Delhi",
+      "offset": {
+        "dx": 11,
+        "dy": 4,
+        "anchor": "start"
+      },
+      "count": 1,
+      "people": [
+        {
+          "login": "jy7lsna",
+          "avatar": "https://avatars.githubusercontent.com/u/121849188?v=4&s=64"
         }
       ],
       "more": 0
@@ -982,23 +1027,23 @@
       "more": 0
     }
   ],
-  "cities": 34,
+  "cities": 35,
   "countryCount": 27,
   "regions": [
     {
       "name": "Asia",
-      "count": 25,
+      "count": 26,
       "percent": 22
     },
     {
       "name": "Europe",
       "count": 18,
-      "percent": 16
+      "percent": 15
     },
     {
       "name": "North America",
-      "count": 15,
-      "percent": 13
+      "count": 16,
+      "percent": 14
     },
     {
       "name": "Oceania",
@@ -1007,7 +1052,7 @@
     },
     {
       "name": "South America",
-      "count": 3,
+      "count": 4,
       "percent": 3
     },
     {
@@ -1017,7 +1062,7 @@
     },
     {
       "name": "Unlisted",
-      "count": 47,
+      "count": 49,
       "note": "Contributors whose GitHub profile does not say where they are.",
       "percent": 42
     }
@@ -1072,6 +1117,10 @@
       "avatar": "https://avatars.githubusercontent.com/u/159745380?v=4&s=64"
     },
     {
+      "login": "badmonster0",
+      "avatar": "https://avatars.githubusercontent.com/u/1772842?v=4&s=64"
+    },
+    {
       "login": "BN-KR",
       "avatar": "https://avatars.githubusercontent.com/u/151679212?v=4&s=64"
     },
@@ -1124,6 +1173,10 @@
       "avatar": "https://avatars.githubusercontent.com/u/130430423?v=4&s=64"
     },
     {
+      "login": "gabsferreira",
+      "avatar": "https://avatars.githubusercontent.com/u/810549?v=4&s=64"
+    },
+    {
       "login": "giozadi",
       "avatar": "https://avatars.githubusercontent.com/u/43352271?v=4&s=64"
     },
@@ -1166,6 +1219,10 @@
     {
       "login": "justedennnnn",
       "avatar": "https://avatars.githubusercontent.com/u/72536838?v=4&s=64"
+    },
+    {
+      "login": "jy7lsna",
+      "avatar": "https://avatars.githubusercontent.com/u/121849188?v=4&s=64"
     },
     {
       "login": "kbespalov",
@@ -1230,6 +1287,10 @@
     {
       "login": "metrofun",
       "avatar": "https://avatars.githubusercontent.com/u/946519?v=4&s=64"
+    },
+    {
+      "login": "mithileshgau",
+      "avatar": "https://avatars.githubusercontent.com/u/55141824?v=4&s=64"
     },
     {
       "login": "MitulShah1",
@@ -1458,6 +1519,10 @@
     {
       "login": "yaront1111",
       "avatar": "https://avatars.githubusercontent.com/u/76696443?v=4&s=64"
+    },
+    {
+      "login": "yodu-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/367237958?v=4&s=64"
     },
     {
       "login": "yura-build",
