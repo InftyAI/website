@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16",
-  "total": 118,
+  "generated": "2026-12-18",
+  "total": 119,
   "located": 69,
   "places": [
     {
@@ -1062,7 +1062,7 @@
     },
     {
       "name": "Unlisted",
-      "count": 49,
+      "count": 50,
       "note": "Contributors whose GitHub profile does not say where they are.",
       "percent": 42
     }
@@ -1095,6 +1095,10 @@
     {
       "login": "alirezamshi",
       "avatar": "https://avatars.githubusercontent.com/u/121011194?v=4&s=64"
+    },
+    {
+      "login": "almostintuitive",
+      "avatar": "https://avatars.githubusercontent.com/u/5416288?v=4&s=64"
     },
     {
       "login": "amedinat",
