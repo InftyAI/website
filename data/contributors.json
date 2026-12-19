@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18",
-  "total": 119,
+  "generated": "2026-12-19",
+  "total": 120,
   "located": 69,
   "places": [
     {
@@ -1043,7 +1043,7 @@
     {
       "name": "North America",
       "count": 16,
-      "percent": 14
+      "percent": 13
     },
     {
       "name": "Oceania",
@@ -1062,9 +1062,9 @@
     },
     {
       "name": "Unlisted",
-      "count": 50,
+      "count": 51,
       "note": "Contributors whose GitHub profile does not say where they are.",
-      "percent": 42
+      "percent": 43
     }
   ],
   "people": [
@@ -1423,6 +1423,10 @@
     {
       "login": "Sarthak-Shreshtha01",
       "avatar": "https://avatars.githubusercontent.com/u/78229815?v=4&s=64"
+    },
+    {
+      "login": "SebConejo",
+      "avatar": "https://avatars.githubusercontent.com/u/11723962?v=4&s=64"
     },
     {
       "login": "segevshlomovIBM",
